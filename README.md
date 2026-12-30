@@ -1,5 +1,7 @@
 # evolved-bra
 
+日本語 | [English](README.en.md)
+
 胸の揺れを有限要素法で計算し、揺れを抑えながら体を締め付けないブラの型を、進化計算と機械学習で探すプログラムと、その結果です。
 
 *Finite-element simulation of breast motion on the GPU, with an evolutionary search for bra patterns that reduce motion without squeezing the body. Documentation is in Japanese. Start with `python export.py` to reproduce the results table, or `python evolve.py sports` to run your own search.*
