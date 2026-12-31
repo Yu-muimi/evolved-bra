@@ -16,7 +16,18 @@
 
 [結果とデータ](docs/v2/README.md)、[論文（PDF）](docs/v2/evolved-bra-v2.ja.pdf)
 
-ここから下の結果とプログラムは、evolved-bra V1 のものです。
+evolved-bra V2 のプログラムは [`v2/`](v2/README.md) にあります。下の準備をしたあと、次のように使います。
+
+```
+cd v2
+python test_search.py           探索の記録を再現できるか（GPU 不要、数秒）
+python check.py transfer 200    200 mL の体に着せて、公開した値と並べる
+python search.py 728            728 mL の体で、設計を探す
+```
+
+動かし方、結果の再現のしかた、点の付け方、evolved-bra V1 との違いは [v2/README.md](v2/README.md) に書きました。
+
+ここから下は、evolved-bra V1 の結果とプログラムの説明です。
 
 ## 結果
 
@@ -133,6 +144,8 @@ GPU やドライバーが違うと、数値が少し変わるかもしれませ�
 | `export.py`、`serve.py`、`web/` | 数値と立体の書き出し、画面 |
 | `param_list.py`、`body_shape.py` | 値の一覧を作る、まわりの体の形を作る（MakeHuman のデータが別に必要） |
 | `logs/` | 学習の全記録（1行に1案：型の値、親、測った値） |
+| `v2/` | evolved-bra V2 のプログラム。上のファイルとは別に動く（[説明](v2/README.md)） |
+| `docs/v2/` | evolved-bra V2 の論文、図、データ |
 
 説明書：[結果と限界](docs/RESULTS.md)、[研究の経過](docs/HISTORY.md)、[値の一覧](docs/PARAMETERS.md)、[文献](docs/REFERENCES.md)、[AI エージェント向けの案内](AGENTS.md)
 

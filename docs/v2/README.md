@@ -45,10 +45,10 @@ evolved-bra V1 のスポーツブラの設計を、片側200〜1,200 mL の6つ�
 
 探索の記録では、`g` が設計を表す53個の値、`gen` が世代、`par` が親の番号、`how` が作り方、`r` が計算で得た値です。
 
-evolved-bra V2 の計算プログラムは、ここには入っていません。リポジトリのプログラムは evolved-bra V1 のもので、V2 の値はそのままでは再現できません。
+計算プログラムは [`v2/`](../../v2/README.md) にあります。上の値の計算し直し方も、そこに書きました。リポジトリのいちばん上の階層にあるプログラムは evolved-bra V1 のものです。
 
 ## 使ったデータとライセンス
 
 ここにある文章、図、数値は [MIT](../../LICENSE) です。
 
-胴と腕の動きには、Carter, Chen, Cazzola, Trewartha, Preatoni (2024) の[走行の計測データ](https://doi.org/10.15125/BATH-01341)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）から、1人分を周期で平均して使いました。元のデータは入っていません。
+胴と腕の動きには、Carter, Chen, Cazzola, Trewartha, Preatoni (2024) の[走行の計測データ](https://doi.org/10.15125/BATH-01341)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）から、1人分を周期で平均して使いました。平均した動きは `v2/data/motion/` に入れています。元のデータは入っていません。

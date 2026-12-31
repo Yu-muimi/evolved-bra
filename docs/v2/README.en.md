@@ -45,10 +45,10 @@ This study improves the evolved-bra V1 sports-bra design on six bodies of 200 to
 
 In the search logs, `g` holds the 53 values that describe a design, `gen` the generation, `par` the parent IDs, `how` the way the design was made, and `r` the computed values.
 
-The evolved-bra V2 solver is not included. The program in this repository is evolved-bra V1 and does not reproduce the V2 values as it stands.
+The program is in [`v2/`](../../v2/README.en.md), along with instructions for recomputing these values. The program at the top level of the repository is evolved-bra V1.
 
 ## Data sources and license
 
 The text, figures and values here are under the [MIT License](../../LICENSE).
 
-Trunk and arm motion came from the [running data set](https://doi.org/10.15125/BATH-01341) by Carter, Chen, Cazzola, Trewartha and Preatoni (2024), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). One person's data were averaged over cycles. The original data are not included.
+Trunk and arm motion came from the [running data set](https://doi.org/10.15125/BATH-01341) by Carter, Chen, Cazzola, Trewartha and Preatoni (2024), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). One person's data were averaged over cycles. The averaged motion is in `v2/data/motion/`. The original data are not included.

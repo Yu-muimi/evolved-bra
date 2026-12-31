@@ -6,7 +6,7 @@
 
 A program that simulates breast motion with the finite element method, then uses evolutionary computation and machine learning to search for bra patterns that reduce motion without squeezing the body. The results are included.
 
-The other documents, the viewer and the program output are in Japanese.
+The evolved-bra V2 documents and the guide for AI agents are also in English. The other documents, the viewer and the program output are in Japanese.
 
 ## evolved-bra V2
 
@@ -16,7 +16,18 @@ The sports-bra design was improved on six bodies of 200 to 1,200 mL per breast. 
 
 [Results and data](docs/v2/README.en.md), [paper (PDF)](docs/v2/evolved-bra-v2.en.pdf)
 
-The results and program below are evolved-bra V1.
+The evolved-bra V2 program is in [`v2/`](v2/README.en.md). After the setup below, use it like this:
+
+```
+cd v2
+python test_search.py           Is the search log reproduced? (no GPU needed, a few seconds)
+python check.py transfer 200    Fit designs to the 200 mL body and compare with the published values
+python search.py 728            Search for a design on the 728 mL body
+```
+
+See [v2/README.en.md](v2/README.en.md) for usage, how to reproduce the results, scoring, and the differences from evolved-bra V1.
+
+Everything below describes the evolved-bra V1 results and program.
 
 ## Results
 
@@ -135,6 +146,8 @@ Results may differ slightly with a different GPU or driver. Such differences can
 | `export.py`, `serve.py`, `web/` | Export of figures and 3D data, viewer |
 | `param_list.py`, `body_shape.py` | Generate the parameter list; generate the surrounding body shape (requires MakeHuman data, not included) |
 | `logs/` | Full search logs (one candidate per line: pattern parameters, parents, measured values) |
+| `v2/` | evolved-bra V2 program, which runs separately from the files above ([guide](v2/README.en.md)) |
+| `docs/v2/` | evolved-bra V2 paper, figures and data |
 
 Documents: [Guide for AI agents](AGENTS.en.md). In Japanese: [Results and limitations](docs/RESULTS.md), [Research history](docs/HISTORY.md), [Parameter list](docs/PARAMETERS.md), [References](docs/REFERENCES.md).
 

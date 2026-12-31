@@ -6,7 +6,18 @@ Guidance for AI agents working in this repository. For the human-facing descript
 
 ## What this program does
 
-It simulates breast motion with the finite element method (on the GPU, with NVIDIA Warp) and searches for bra patterns by evolutionary computation, scoring each one on motion, load at the base of the breast, tightness and the amount of stiff fabric. All Python files are at the top level and import one another.
+It simulates breast motion with the finite element method (on the GPU, with NVIDIA Warp) and searches for bra patterns by evolutionary computation, scoring each one on motion, load at the base of the breast, tightness and the amount of stiff fabric.
+
+There are two programs, and they do not import each other.
+
+| Location | Contents |
+|---|---|
+| Top level | evolved-bra V1 (sports bra and regular bra) |
+| `v2/` | evolved-bra V2 (sports bra, bodies of six sizes). See [v2/README.en.md](v2/README.en.md) |
+
+Files such as `solver.py`, `model.py` and `multi.py` exist in both places with different contents. Do not copy a fix from one to the other, and do not put both folders on `sys.path` at once. In reports, always write "evolved-bra V1" or "evolved-bra V2".
+
+# evolved-bra V1 (top level)
 
 ## Commands
 
@@ -42,3 +53,34 @@ After any change, make sure at least the three tests above pass. If Japanese out
 - Motion can always be reduced by simply squeezing harder. When comparing results, always report tightness and shoulder pressure along with motion.
 - Do not change values in `materials.py` just to match measurements. When you change one, state its source; if it is not in the literature, mark it as an assumption (`仮定`).
 - Lengths are in metres; x = left–right (left is positive), y = up, z = forward. Use mm and kPa for anything shown to the user.
+
+# evolved-bra V2 (`v2/`)
+
+## Commands
+
+Run these from inside `v2`.
+
+```
+cd v2
+python test_search.py                       # No GPU, a few seconds. Should end with 12 / 12
+python check.py transfer 200                # Values in Table 3, shown next to the published ones
+python check.py flat 728 --strap-bug        # Other cases. Add --strap-bug when comparing with checks.json
+python search.py 728                        # Search. Can be resumed
+```
+
+After any change, run `test_search.py`. If the change affects the simulation, also check that `check.py transfer 200` still matches the published values.
+
+## Data flow
+
+`design_full.py`, `design_soft.py` (53 values → pattern) → `model.py` (body, motion, arms, fabric mesh) → `run.py` (fit and move) → `solver.py` (GPU computation) → `multi.py`, `evaluate.py` (measure) → `lab.py` (score on one body) → `score.py` (score) → `search.py` (next candidates), `check.py` (checks)
+
+## Things to watch
+
+- **`../docs/v2/data/` is the record of the published results. Do not modify it.** New runs go to `v2/runs/`.
+- `model.STRAP_WEB` switches the strap calculation: 100 is corrected, 0 is before the correction. The search logs and `checks.json` use 0, and `strap_corrected.json` uses 100. Do not mix them in a comparison.
+- `lab.SizeLab` changes module variables in `model` and `multi`. **Create only one per process**, and use a separate process for another body.
+- Only the settings from `model.use_v2` apply. The initial values of `V`, `ANAT` and `SIZES` are those of evolved-bra V1, and `use_v2` overrides them.
+- The scoring formula differs from evolved-bra V1. Do not compare scores in the evolved-bra V1 `logs/` directly with evolved-bra V2 scores.
+- Root load depends strongly on mesh size and is not scored. State plainly that evolved-bra V1 reduces it more.
+- `data/motion/` is adapted from CC BY 4.0 measurements. Keep the attribution.
+- Designs that diverge are recorded as `fail` and not used.
