@@ -1,3 +1,5 @@
+![The evolved patterns for a sports bra and a regular bra](docs/images/evolved-bra.png)
+
 # evolved-bra
 
 [日本語](README.md) | English

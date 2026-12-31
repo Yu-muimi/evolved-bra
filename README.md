@@ -1,3 +1,5 @@
+![スポブラと普通のブラに、進化計算で選んだ型を着せた図](docs/images/evolved-bra.png)
+
 # evolved-bra
 
 日本語 | [English](README.en.md)
