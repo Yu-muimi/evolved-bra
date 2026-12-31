@@ -1,0 +1,150 @@
+{
+ "200": {
+  "design_200": {
+   "score": 52.7366,
+   "tightness": 0.4208,
+   "motion_reduction_pct": 65.875,
+   "root_load_reduction_pct": 11.1106,
+   "stiff_fabric_index": 0.2275,
+   "required_friction": 0.0707
+  },
+  "design_1200": {
+   "score": 53.4092,
+   "tightness": 0.4479,
+   "motion_reduction_pct": 67.6122,
+   "root_load_reduction_pct": 4.1476,
+   "stiff_fabric_index": 0.2495,
+   "required_friction": 0.0707
+  },
+  "v1_306": {
+   "score": 49.2354,
+   "tightness": 0.4499,
+   "motion_reduction_pct": 65.6857,
+   "root_load_reduction_pct": 14.5865,
+   "stiff_fabric_index": 0.3234,
+   "required_friction": 0.0868
+  }
+ },
+ "310": {
+  "design_310": {
+   "score": 53.4965,
+   "tightness": 0.451,
+   "motion_reduction_pct": 68.7292,
+   "root_load_reduction_pct": 19.6853,
+   "stiff_fabric_index": 0.2822,
+   "required_friction": 0.0963
+  },
+  "design_1200": {
+   "score": 53.6679,
+   "tightness": 0.453,
+   "motion_reduction_pct": 68.6423,
+   "root_load_reduction_pct": 11.9446,
+   "stiff_fabric_index": 0.2726,
+   "required_friction": 0.0821
+  },
+  "v1_306": {
+   "score": 49.4859,
+   "tightness": 0.4709,
+   "motion_reduction_pct": 66.9872,
+   "root_load_reduction_pct": 20.4892,
+   "stiff_fabric_index": 0.3479,
+   "required_friction": 0.1002
+  }
+ },
+ "515": {
+  "design_515": {
+   "score": 51.8264,
+   "tightness": 0.3346,
+   "motion_reduction_pct": 64.1876,
+   "root_load_reduction_pct": 20.1407,
+   "stiff_fabric_index": 0.2447,
+   "required_friction": 0.1579
+  },
+  "design_1200": {
+   "score": 52.9659,
+   "tightness": 0.4576,
+   "motion_reduction_pct": 69.0294,
+   "root_load_reduction_pct": 19.8419,
+   "stiff_fabric_index": 0.3066,
+   "required_friction": 0.0987
+  },
+  "v1_306": {
+   "score": 49.1992,
+   "tightness": 0.4717,
+   "motion_reduction_pct": 67.7954,
+   "root_load_reduction_pct": 26.5418,
+   "stiff_fabric_index": 0.384,
+   "required_friction": 0.137
+  }
+ },
+ "728": {
+  "design_728": {
+   "score": 49.7759,
+   "tightness": 0.4716,
+   "motion_reduction_pct": 67.8538,
+   "root_load_reduction_pct": 17.3814,
+   "stiff_fabric_index": 0.3668,
+   "required_friction": 0.1523
+  },
+  "design_1200": {
+   "score": 50.0305,
+   "tightness": 0.4645,
+   "motion_reduction_pct": 67.0861,
+   "root_load_reduction_pct": 8.1782,
+   "stiff_fabric_index": 0.3363,
+   "required_friction": 0.1314
+  },
+  "v1_306": {
+   "score": 46.002,
+   "tightness": 0.4986,
+   "motion_reduction_pct": 65.9956,
+   "root_load_reduction_pct": 25.7886,
+   "stiff_fabric_index": 0.4172,
+   "required_friction": 0.1803
+  }
+ },
+ "850": {
+  "design_850": {
+   "score": 47.6935,
+   "tightness": 0.3767,
+   "motion_reduction_pct": 61.611,
+   "root_load_reduction_pct": 12.1204,
+   "stiff_fabric_index": 0.2755,
+   "required_friction": 0.1783
+  },
+  "design_1200": {
+   "score": 48.2411,
+   "tightness": 0.4671,
+   "motion_reduction_pct": 65.8724,
+   "root_load_reduction_pct": -3.1816,
+   "stiff_fabric_index": 0.3542,
+   "required_friction": 0.1502
+  },
+  "v1_306": {
+   "score": 44.0188,
+   "tightness": 0.5019,
+   "motion_reduction_pct": 64.6417,
+   "root_load_reduction_pct": 23.899,
+   "stiff_fabric_index": 0.4365,
+   "required_friction": 0.1913
+  }
+ },
+ "1200": {
+  "design_1200": {
+   "score": 43.6137,
+   "tightness": 0.4699,
+   "motion_reduction_pct": 62.5765,
+   "root_load_reduction_pct": -8.7545,
+   "stiff_fabric_index": 0.3972,
+   "required_friction": 0.2013
+  },
+  "v1_306": {
+   "score": 33.5358,
+   "tightness": 0.5085,
+   "motion_reduction_pct": 60.3071,
+   "root_load_reduction_pct": 15.5802,
+   "stiff_fabric_index": 0.4793,
+   "required_friction": 0.2538
+  }
+ }
+}

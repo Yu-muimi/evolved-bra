@@ -8,6 +8,16 @@
 
 *Finite-element simulation of breast motion on the GPU, with an evolutionary search for bra patterns that reduce motion without squeezing the body. Documentation is in Japanese. Start with `python export.py` to reproduce the results table, or `python evolve.py sports` to run your own search.*
 
+## evolved-bra V2
+
+[![evolved-bra V2 の設計を着せた、大きさの違う体](docs/v2/images/evolved-bra-v2.png)](docs/v2/README.md)
+
+片側200〜1,200 mL の6つの体で、スポーツブラの設計を改良しました。1つの設計が、調べた21の体すべてで evolved-bra V1 の評価点を上回りました。一方、胸の付け根の負担は evolved-bra V1 のほうが減ります。
+
+[結果とデータ](docs/v2/README.md)、[論文（PDF）](docs/v2/evolved-bra-v2.ja.pdf)
+
+ここから下の結果とプログラムは、evolved-bra V1 のものです。
+
 ## 結果
 
 ![5つの型の結果](docs/images/results.png)

@@ -8,6 +8,16 @@ A program that simulates breast motion with the finite element method, then uses
 
 The other documents, the viewer and the program output are in Japanese.
 
+## evolved-bra V2
+
+[![Bodies of different sizes wearing evolved-bra V2 designs](docs/v2/images/evolved-bra-v2.png)](docs/v2/README.en.md)
+
+The sports-bra design was improved on six bodies of 200 to 1,200 mL per breast. One design scored higher than evolved-bra V1 on all 21 bodies tested. evolved-bra V1 still reduces the load at the root of the breast more.
+
+[Results and data](docs/v2/README.en.md), [paper (PDF)](docs/v2/evolved-bra-v2.en.pdf)
+
+The results and program below are evolved-bra V1.
+
 ## Results
 
 ![Results for the five cases](docs/images/results.png)
