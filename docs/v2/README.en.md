@@ -13,7 +13,7 @@ This study improves the evolved-bra V1 sports-bra design on six bodies of 200 to
 - One design (#96), found on the 1,200 mL body, scored 3.5 to 10.7 points higher than evolved-bra V1 on all 21 bodies tested, which differed in size, asymmetry and build.
 - Separate designs for each size showed no advantage.
 - The gain in motion reduction was small, 0.7 to 2.5 percentage points. Most of the score difference came from using less stiff fabric and, on the largest body, from less band slip.
-- Compared with uniform fabric at the same tightness, the stiff-fabric index was 40–54% as large. Motion was not reduced more.
+- Compared with a uniform version at the same tightness, with the cups, straps, band and back all in 1.68 MPa fabric, the stiff-fabric index was 40–54% as large. Most of this difference comes from softer fabric in the straps, band and back, not from the stiffness layout of the cups. Motion was not reduced more.
 - **Weakness: evolved-bra V1 reduced the load at the root of the breast more on all 21 bodies. At 850 and 1,200 mL, the new design raised that load above wearing no bra, by 3.2% and 8.8%.**
 
 **All figures are simulation results, not measurements on people.**
